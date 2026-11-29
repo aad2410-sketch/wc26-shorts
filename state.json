@@ -1,6 +1,6 @@
 {
-  "pillar_idx": 276,
-  "voice_idx": 388,
+  "pillar_idx": 277,
+  "voice_idx": 389,
   "posted": [
     {
       "file": "2026-06-11-preview-preview.mp4",
@@ -1376626,6 +1376626,18 @@
         "#hottake"
       ],
       "pillar": "hot_take",
+      "date": "2026-11-29"
+    },
+    {
+      "file": "2026-11-29-preview-trivia.mp4",
+      "title": "Only one player won 3 World Cups",
+      "description": "FIFA World Cup 2026 - daily shorts.\n#WorldCup2026 #FIFAWorldCup #trivia",
+      "hashtags": [
+        "#WorldCup2026",
+        "#FIFAWorldCup",
+        "#trivia"
+      ],
+      "pillar": "trivia",
       "date": "2026-11-29"
     }
   ],
