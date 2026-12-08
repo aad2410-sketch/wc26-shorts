@@ -1,6 +1,6 @@
 {
-  "pillar_idx": 291,
-  "voice_idx": 406,
+  "pillar_idx": 292,
+  "voice_idx": 407,
   "posted": [
     {
       "file": "2026-06-11-preview-preview.mp4",
@@ -1495782,6 +1495782,18 @@
         "#stats"
       ],
       "pillar": "stats",
+      "date": "2026-12-08"
+    },
+    {
+      "file": "2026-12-08-preview-hot_take.mp4",
+      "title": "48 teams will RUIN nothing",
+      "description": "FIFA World Cup 2026 - daily shorts.\n#WorldCup2026 #FIFAWorldCup #hottake",
+      "hashtags": [
+        "#WorldCup2026",
+        "#FIFAWorldCup",
+        "#hottake"
+      ],
+      "pillar": "hot_take",
       "date": "2026-12-08"
     }
   ],
